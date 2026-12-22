@@ -1,0 +1,8 @@
+# downloaded count files (the single-cell notebook fetches them itself)
+tcell/data/
+data/
+
+.ipynb_checkpoints/
+__pycache__/
+*.slides.html
+.DS_Store
