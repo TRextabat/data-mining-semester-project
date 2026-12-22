@@ -1,0 +1,21 @@
+# ReformUK_Final.ipynb: the environment of the recorded run
+#   conda env create -f environment.yml
+#   conda activate reformuk
+#   jupyter notebook ReformUK_Final.ipynb
+name: reformuk
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - scikit-learn==1.6.1
+      - pandas==2.2.3
+      - numpy==2.4.6
+      - scipy==1.18.1
+      - matplotlib==3.11.2
+      - threadpoolctl==3.7.0
+      - joblib==1.6.0
+      - notebook
+      - nbconvert==7.18.0
+      - ipykernel==7.4.0

@@ -1,0 +1,14 @@
+# ReformUK_Final.ipynb: the library versions of the recorded run (Python 3.13)
+# pip install -r requirements.txt
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.18.1
+matplotlib==3.11.2
+threadpoolctl==3.7.0
+joblib==1.6.0
+
+# to open the notebook and build the slides
+notebook
+nbconvert==7.18.0
+ipykernel==7.4.0
