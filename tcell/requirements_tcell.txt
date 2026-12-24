@@ -1,4 +1,4 @@
-# Versions of the recorded run of TCell_NaiveMemory.ipynb (Python 3.13)
+# Versions of the recorded run of TCell_NaiveMemory_v2.ipynb (Python 3.13)
 scanpy==1.13.1
 anndata==0.14.0
 muon==0.2.2
